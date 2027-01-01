@@ -29,9 +29,9 @@ export const MeetTheGardener: React.FC<MeetTheGardenerProps> = ({ isNight }) => 
               <div className={`arch-top overflow-hidden border border-[#E8AEB0]/35 p-2.5 ${cardBg}`}>
                 <div className="arch-top relative aspect-[4/5] overflow-hidden">
                   <img
-                    src="/images/curators-room.jpg"
-                    alt="Warm study desk"
-                    className="h-full w-full object-cover"
+                    src="/images/imen-about.jpg"
+                    alt="Imen Nour El Houda Boudjira in Algiers with Maqam Echahid at sunset"
+                    className="h-full w-full object-cover object-center"
                   />
                 </div>
               </div>

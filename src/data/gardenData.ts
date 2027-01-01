@@ -949,7 +949,6 @@ export const GARDENER = {
   intro:
     'I study Computer Science and Artificial Intelligence at the National Higher School of Artificial Intelligence (ENSIA). Most of my work grows around machine learning, LLM systems, and thoughtful web applications.',
   paragraphs: [
-    'During my internship at IRIS in Setif, I worked on an ML-driven fleet assignment and route chaining platform using Python, FastAPI, XGBoost, LightGBM, and graph-based Minimum Path Cover optimization.',
     'Outside coursework in deep learning, NLP, computer vision, reinforcement learning, cybersecurity, and quantum computing, I like building public tools and small expressive web projects — like Make a Wish, Bloom & Tell, DataLens AI, Echo Mind, ORBIT, and Mind Grid. I also taught Classification during the online phase of AI Camp and mentored teams at HAICK 2026.',
   ],
   currentlyTending: [

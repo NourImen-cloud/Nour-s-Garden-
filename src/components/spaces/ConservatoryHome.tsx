@@ -108,26 +108,9 @@ export const ConservatoryHome: React.FC<ConservatoryHomeProps> = ({
               <span>Step In</span>
               <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
             </button>
-
-            <button
-              type="button"
-              onClick={() => onNavigate('journey')}
-              className="font-serif text-lg italic text-[#F0B8BA] underline decoration-[#F0B8BA]/60 underline-offset-4 transition-colors hover:text-[#FAF2F2] cursor-pointer"
-            >
-              Garden Journal
-            </button>
           </motion.div>
         </div>
       </div>
-
-      {/* Bottom-Left Subtle Navigation Hint */}
-      <button
-        type="button"
-        onClick={() => onNavigate('projects')}
-        className="fixed bottom-5 left-6 z-30 hidden items-center gap-2 font-serif text-sm italic text-[#F0B8BA] transition-colors hover:text-[#FAF2F2] sm:inline-flex sm:left-9 cursor-pointer"
-      >
-        <span>Enter the Flower Beds →</span>
-      </button>
 
       {/* Bottom-Right Real Social Links */}
       <div className="fixed right-6 bottom-4 z-30 flex items-center gap-2.5 sm:right-9 sm:bottom-5">

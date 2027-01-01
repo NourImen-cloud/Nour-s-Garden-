@@ -19,7 +19,7 @@ export const ConservatoryHome: React.FC<ConservatoryHomeProps> = ({
       {/* Full-bleed edge-to-edge conservatory photograph (Zero black bars!) */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
         <img
-          src="/images/nours-garden-home.jpg"
+          src="/images/nours-garden-clean.jpg"
           alt="Victorian conservatory with pink roses under a glass bell jar"
           className={`h-full w-full object-cover object-right transition-all duration-700 ${
             isNight ? 'brightness-[0.68] contrast-[1.06]' : 'brightness-[0.98]'

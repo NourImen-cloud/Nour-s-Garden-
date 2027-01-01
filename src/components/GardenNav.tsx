@@ -45,10 +45,10 @@ export const GardenNav: React.FC<GardenNavProps> = ({
   return (
     <>
       <header
-        className={`pointer-events-none fixed top-0 left-0 right-0 z-40 px-5 pt-5 sm:px-9 sm:pt-6 ${
+        className={`pointer-events-none fixed top-0 left-0 right-0 z-40 px-5 pt-4 sm:px-9 sm:pt-5 ${
           currentSpace === 'home'
             ? ''
-            : 'bg-gradient-to-b from-[#181214]/92 via-[#181214]/65 to-transparent pb-6'
+            : 'border-b border-[#F0B8BA]/18 bg-[#181214]/92 pb-4 backdrop-blur-md'
         }`}
       >
         <div className="flex items-center justify-between gap-4">

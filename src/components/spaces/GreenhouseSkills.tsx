@@ -21,9 +21,9 @@ export const GreenhouseSkills: React.FC<GreenhouseSkillsProps> = ({ isNight }) =
       }`}
     >
       <div className="mx-auto max-w-6xl">
-        {/* Greenhouse Header + Still Life */}
-        <div className="mb-12 grid grid-cols-1 items-end gap-8 border-b border-[#E8AEB0]/30 pb-10 lg:grid-cols-12">
-          <div className="lg:col-span-6">
+        {/* Greenhouse Header */}
+        <div className="mb-12 border-b border-[#E8AEB0]/30 pb-10">
+          <div className="max-w-3xl">
             <p className="font-sans text-[11px] tracking-[0.22em] uppercase text-[#E8AEB0]">
               The Greenhouse · Growing Technical Stack
             </p>
@@ -47,19 +47,6 @@ export const GreenhouseSkills: React.FC<GreenhouseSkillsProps> = ({ isNight }) =
                   {stage}
                 </span>
               ))}
-            </div>
-          </div>
-
-          <div className="lg:col-span-6">
-            <div className="arch-top overflow-hidden border border-[#E9CAA0]/35 bg-[#1E1518] p-2.5">
-              <div className="arch-top relative aspect-[16/10] overflow-hidden">
-                <img
-                  src="/images/workshop-flatlay.jpg"
-                  alt="Botanical desk instruments"
-                  className="h-full w-full object-cover brightness-90"
-                />
-                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#1E1518]/60 via-transparent to-transparent" />
-              </div>
             </div>
           </div>
         </div>

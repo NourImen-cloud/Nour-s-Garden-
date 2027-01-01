@@ -230,7 +230,7 @@ export const FlowerBedsProjects: React.FC<FlowerBedsProjectsProps> = ({
                     kind={openProject.flower.kind}
                     petalColor={openProject.flower.petalColor}
                     centerColor={openProject.flower.centerColor}
-                    className="h-32 w-32 drop-shadow-lg"
+                    className="h-44 w-44 drop-shadow-lg"
                   />
                 </div>
                 <p className="mt-3 font-serif text-2xl italic text-[#FAF2F2]">
@@ -242,16 +242,6 @@ export const FlowerBedsProjects: React.FC<FlowerBedsProjectsProps> = ({
                 <p className="mt-2 rounded-full border border-[#E9CAA0]/40 px-3 py-1 font-sans text-[10px] tracking-wider uppercase text-[#E9CAA0]">
                   {openProject.flower.meaning}
                 </p>
-
-                {openProject.image && (
-                  <div className="mt-6 w-full overflow-hidden rounded-xl border border-[#E8AEB0]/25">
-                    <img
-                      src={openProject.image}
-                      alt={openProject.title}
-                      className="aspect-[4/3] w-full object-cover"
-                    />
-                  </div>
-                )}
               </div>
 
               <div className="flex flex-col justify-between p-6 sm:p-8 md:col-span-7">
